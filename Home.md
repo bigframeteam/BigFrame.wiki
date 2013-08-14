@@ -3,8 +3,7 @@ Unlike all previous benchmarks which are either micro benchmarks or benchmarks f
 ## User Documentation
 There is a small corpus of helpful documents on BigFrame. The [bigframe-users](https://groups.google.com/forum/#!forum/bigframe-users) mailing list is a helpful resource for beginners
 
-## Developer Documentation
-
-###  External Resource:
 * [Slides for BigFrame](http://www4.comp.polyu.edu.hk/~cszahe/publications/hadoop_summit_2013.pptx) (A brief introduction about BigFrame is presented in Hadoop Submit 2013.)
 * [Paper describes our main idea](http://www4.comp.polyu.edu.hk/~cszahe/publications/paper.pdf) 
+
+## Developer Documentation
