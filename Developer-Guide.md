@@ -1,5 +1,5 @@
 ## Setup
-Get the latest version of Shark.
+Get the latest version of BigFrame.
 
     $ git clone https://github.com/bigframeteam/BigFrame.git
 
