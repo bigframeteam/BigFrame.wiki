@@ -2,7 +2,7 @@ Unlike all previous benchmarks which are either micro benchmarks or benchmarks f
 
 ## Highlights
 ### Benchmark for Big Data Analytic
-More and more practitioner and researcher achieve the consensus that, there exists no benchmark can satisfy the needs for the Big Data environment now. 
+More and more practitioners and researchers achieve the consensus that, there exists no benchmark can satisfy the needs for the Big Data environment now. 
 
 ### A Benchmark Generator
 
