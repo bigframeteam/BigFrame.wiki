@@ -7,3 +7,4 @@ There is a small corpus of helpful documents on BigFrame. The [bigframe-users](h
 * [Paper describes our main idea](http://www4.comp.polyu.edu.hk/~cszahe/publications/paper.pdf) 
 
 ## Developer Documentation
+For people who are interested in contributing:
