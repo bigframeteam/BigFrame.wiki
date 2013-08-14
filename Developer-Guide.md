@@ -7,4 +7,5 @@ We use a combination of vim and Eclipse to develop BigFrame. It is often handy t
 2. Install the Scala IDE for Eclipse plugin. See http://scala-ide.org/download/current.html
 
 To generate the Eclipse project files, do
+
 `sbt/sbt eclipse`
