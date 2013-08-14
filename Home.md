@@ -1,13 +1,7 @@
 Unlike all previous benchmarks which are either micro benchmarks or benchmarks for very specific domains, BigFrame is actually a Benchmark Generator targeting for next-generation big data analytic. Given BigFrame, a user now can generate her own benchmark tailored to her special needs, according to the Data variety, volume and velocity she specified. 
 
-## Highlights
-### Benchmark for Big Data Analytic
-More and more practitioners and researchers achieve the consensus that, there exists no benchmark can satisfy the needs for the Big Data Analytic now. 
-The existing benchmarks, like TPCDS, 
-
-### A Benchmark Generator
-
 ## User Documentation
+There is a small corpus of helpful documents on BigFrame. The [bigframe-users](https://groups.google.com/forum/#!forum/bigframe-users) mailing list is a helpful resource for beginners
 
 ## Developer Documentation
 
