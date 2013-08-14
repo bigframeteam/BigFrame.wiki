@@ -8,4 +8,4 @@ We use a combination of vim and Eclipse to develop BigFrame. It is often handy t
 
 To generate the Eclipse project files, do
 
-$ sbt/sbt eclipse
+    $ sbt/sbt eclipse
