@@ -1,4 +1,7 @@
 ## Setup
+Get the latest version of Shark.
+
+    $ git clone https://github.com/bigframeteam/BigFrame.git
 
 ## Eclipse
 We use a combination of vim and Eclipse to develop BigFrame. It is often handy to use Eclipse when you need to cross-reference a lot to understand the code or to run the debugger. Since some parts of the codes in BigFrame are written in Scala, you will need the Scala IDE for Eclipse to work with.
