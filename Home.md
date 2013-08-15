@@ -6,6 +6,14 @@ There is a small corpus of helpful documents on BigFrame. The [bigframe-users](h
 * [Slides for BigFrame](http://www4.comp.polyu.edu.hk/~cszahe/publications/hadoop_summit_2013.pptx) (A brief introduction about BigFrame is presented in Hadoop Submit 2013.)
 * [Paper describes our main idea](http://www4.comp.polyu.edu.hk/~cszahe/publications/paper.pdf) 
 
+### Workflows
+BigFrame provides a variety of workflows involving different combinations of data types. Current version provides relational data, nested textual data, and graph data. Users can pick the workflows to benchmark their systems against as per their need. Listing below some of the possible workflows categorized based on data they process. This, by no means, is an exhaustive list and we will keep adding more workflows.
+
+* [[Relational data only]]
+* [[Text data only]]
+* [[Mix of relational and text data]]
+* [[Mix of relational, text and graph data]]
+
 ## Developer Documentation
 For people who are interested in contributing:
 
