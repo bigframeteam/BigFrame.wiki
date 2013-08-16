@@ -5,7 +5,7 @@ BigFrame is a benchmark generator, which captures user's requirement by the 3V's
 * The benchmark metrics
 
 ## Benchmark specification
-User can tailor the specification to meet their special needs by modifying the file
+Users can tailor the specification to meet their special needs by modifying the file
 
 `cong/bigframe-core.xml`
 
@@ -20,7 +20,7 @@ For example, to select a application domain to benchmark on, one can specify the
 		</description>
 	 </property>
 
-To specify the data volume, we can choose from five candidate size,
+To specify the data volume, one can choose from five candidate size,
 	
 	<property>
 		<name>bigframe.datavolume</name>
@@ -32,5 +32,27 @@ To specify the data volume, we can choose from five candidate size,
 			large: around 10TB
 			extra large: around 100TB 
 		</description>
+	</property>
+
+Besides the 3V's, users can also specify which engine the query will run on. Further more, if a query involves several data type, users can even tell BigFrame which engine will do the job for a specific data type. For example,
+
+	<property>
+		<name>bigframe.queryengine.relational</name>
+		<value>hadoop</value>
+	</property>
+	
+	<property>
+		<name>bigframe.queryengine.graph</name>
+		<value>spark</value>
+	</property>
+	
+	<property>
+		<name>bigframe.queryengine.nested</name>
+		<value>spark</value>
+	</property>
+
+	<property>
+		<name>bigframe.queryengine.text</name>
+		<value>hadoop</value>
 	</property>
 
