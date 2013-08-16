@@ -4,6 +4,10 @@ BigFrame is a benchmark generator, which captures user's requirement by the 3V's
 * The query stream (with query implementation and driver to run on different systems)
 * The benchmark metrics
 
+## Prequisite
+
+Since BigFrame uses hadoop to do the parallel data generation, it is a must to install hadoop beforehand. Currently, we only test the program on Hadoop version 1.0.4. 
+
 ## Benchmark specification
 Users can tailor the specification to meet their special needs by modifying the file
 
@@ -63,3 +67,4 @@ Before one can actually run the BigFrame program, she needs to modified some con
 
 `conf/config.sh`
 
+For example, it needs to tell where BigFrame can find Spark if one want to run the benchmark on Spark. 
