@@ -11,7 +11,7 @@ BigFrame provides a variety of workflows involving different combinations of dat
 
 * [Relational data only](https://github.com/bigframeteam/BigFrame/wiki/Workflow:-Relational-only)
 * [Text data only](https://github.com/bigframeteam/BigFrame/wiki/Workflow:-Text-only)
-* [[Mix of relational and text data]]
+* [Mix of relational and text data](https://github.com/bigframeteam/BigFrame/wiki/Workflow:-Relational-and-Text)
 * [[Mix of relational, text and graph data]]
 
 ## Developer Documentation
