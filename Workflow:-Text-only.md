@@ -12,7 +12,7 @@ Aggregate sentiment scores over all available tweets for each of the specified p
 * Sentiment analysis is run on all the relevant tweets. Any script packaged in a jar can be used to do this analysis. We provide a naive sentiment extractor by default.
 * Finally, sentiment scores are aggregated to get total sentiment on each of the specified products.
 
-### Scala script
+### Scala script for Spark
 
 ```
    def addSentimentScore(tweets: RDD[(Tweet)]): RDD[(Tweet)] = {
@@ -29,3 +29,4 @@ Aggregate sentiment scores over all available tweets for each of the specified p
    val report = scoredTweets.reduceByKey((a, b) => (a._1, a._2 + b._2)).mapValues(t => t._2)
    report.saveAsTextFile(output_path)
 ```
+Note: 'productStart' and 'productEnd' are selectivity parameters.
