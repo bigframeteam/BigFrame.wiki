@@ -4,7 +4,7 @@ Aggregate sentiment scores over all available tweets for each of the specified p
 
 ### Pictorial workflow
 
-[alt-text](TextWorkflow.png)
+![alt-text](TextWorkflow.png)
 
 ### Description
 
