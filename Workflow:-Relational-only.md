@@ -4,4 +4,4 @@ For a given set of campaigns, find out total sales of products endorsed during t
 
 ### Pictorial workflow
 
-
+![alt-text](RelationalWorkflow.png)
