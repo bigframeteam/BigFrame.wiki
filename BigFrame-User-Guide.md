@@ -6,7 +6,7 @@ BigFrame is a benchmark generator, which captures your requirement by the 3V's, 
 
 ## Prequisite
 
-Since BigFrame uses hadoop to do the parallel data generation, it is a must to install hadoop beforehand. Currently, we only test the program on Hadoop version 1.0.4. 
+Since BigFrame relies on hadoop to do the parallel data generation, it is a must to install hadoop beforehand. Currently, we only test the program on Hadoop version 1.0.4. 
 
 ## Benchmark specification
 You can tailor the specification to meet their special needs by modifying the file
