@@ -9,11 +9,11 @@ BigFrame is a benchmark generator, which captures your requirement by the 3V's, 
 Since BigFrame relies on hadoop to do the parallel data generation, it is a must to install hadoop beforehand. Currently, we only test the program on Hadoop version 1.0.4. 
 
 ## Benchmark specification
-You can tailor the specification to meet their special needs by modifying the file
+You can tailor the specification to meet you special need by modifying the file
 
     cong/bigframe-core.xml
 
-For example, to select a application domain to benchmark on, you can specify the corresponding domain name as following,
+For example, to select an application domain to benchmark on, you can specify the corresponding domain name
 
 	<property>
 		<name>bigframe.application.domain</name>
@@ -38,7 +38,7 @@ To specify the data volume, you can choose from five candidate size,
 		</description>
 	</property>
 
-Besides the 3V's, you can also specify which engine the query will run on. Further more, if a query involves several data type, you can even tell BigFrame which engine will do the job for each specific data type. For example,
+Besides the 3V's, you can also specify which engine the query will run on. Further more, if a query involves several data types, you can even tell BigFrame which engine will do the job for each specific data type. For example,
 
 	<property>
 		<name>bigframe.queryengine.relational</name>
@@ -60,10 +60,10 @@ Besides the 3V's, you can also specify which engine the query will run on. Furth
 		<value>hadoop</value>
 	</property>
 
-Of course, you need to install the corresponding systems before actually run the queries, BigFrame will not do this job for you. 
+Of course, you need to install and setup the corresponding systems before actually run the queries, BigFrame will not do this job for you. 
 
 ## BigFrame Configuration
-Before one can actually run the BigFrame program, you need to modified some configuration in the file
+Before one can actually run the BigFrame program, you need to modified some configurations in the file
 
     conf/config.sh
 
@@ -72,14 +72,14 @@ For example, you need to tell where BigFrame can find Spark if you want to run t
     SPARK_HOME=/path/to/spark_home
 
 ## Run BigFrame
-After finish all the setup above, you can actually run the BigFrame program. The first program you need to run is the data generator. To start the data generator, you can type the following command in BigFrame's root directory
+After finish all the setup above, you can now run the BigFrame program. The first program you need to run is the data generator. To start the data generator, you can type the following command in BigFrame's root directory
 
     /bin/datagen -mode datagen
 
 Then, it will try to generate the set of data you specified before. Be sure that you have started the HDFS and MapReduce Engine. 
 
-After the data generation finish, you can now run the benchmark queries by this command
+After the data generation finish, you can then run the benchmark queries by this command
 
     /bin/qgen -mode runqueries
 
-It will prepare a set of queries based on you benchmark specification, and then run the queries on the system you specified.
+It will prepare a set of queries based on your benchmark specification, and then run the queries on the system you specified.
