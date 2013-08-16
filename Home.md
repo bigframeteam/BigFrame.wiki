@@ -9,7 +9,7 @@ There is a small corpus of helpful documents on BigFrame. The [bigframe-users](h
 ### Workflows
 BigFrame provides a variety of workflows involving different combinations of data types. Current version provides relational data, nested textual data, and graph data. Users can pick the workflows to benchmark their systems against as per their need. Listing below some of the possible workflows categorized based on data they process. This, by no means, is an exhaustive list and we will keep adding more workflows.
 
-* [[Relational data only]]
+* [Relational data only](https://github.com/bigframeteam/BigFrame/wiki/Workflow:-Relational-only)
 * [[Text data only]]
 * [[Mix of relational and text data]]
 * [[Mix of relational, text and graph data]]
