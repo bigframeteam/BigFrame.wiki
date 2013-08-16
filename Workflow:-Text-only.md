@@ -21,12 +21,18 @@ Aggregate sentiment scores over all available tweets for each of the specified p
            try{ extractor.extract(t.text).toDouble } catch { case e: Exception => 0.0 }))
    }
    
+   // parse all tweet JSon objects
    val tweetFile = sc.textFile(path)
    val tweetsRDD = tweetFile.map(line => parse[Tweet](line))
+   // filter out tweets not talking about specified products
    val selected = productStart until productEnd
    val filteredTweets = allTweets filter (t => (selected contains t.product_id.toInt))
-   val scoredTweets = addSentimentScore(filteredTweets) map (t => (t.product_id, (t.created_at, t.sentiment)))
+   // extract sentiment for all filtered tweets
+   val scoredTweets = addSentimentScore(filteredTweets) map (
+	       t => (t.product_id, (t.created_at, t.sentiment)))
+   // sum up the sentiment scores for each product
    val report = scoredTweets.reduceByKey((a, b) => (a._1, a._2 + b._2)).mapValues(t => t._2)
+   // save the result
    report.saveAsTextFile(output_path)
 ```
 Note: 'productStart' and 'productEnd' are selectivity parameters.
