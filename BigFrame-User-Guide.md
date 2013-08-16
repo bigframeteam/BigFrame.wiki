@@ -11,11 +11,11 @@ User can tailor the specification to meet their special needs by modifying the f
 
 For example, to select a application domain to benchmark on, one can specify the corresponding domain name as following,
 
-	$ <property>
-	$	<name>bigframe.application.domain</name>
-	$	<value>BI</value>
-	$	<description>
-	$		Choose the application domain you want to benchmark on.
-	$		Currently, supported applications are: BI
-	$	</description>
-	$ </property>
+	 <property>
+		<name>bigframe.application.domain</name>
+		<value>BI</value>
+		<description>
+			Choose the application domain you want to benchmark on.
+			Currently, supported applications are: BI
+		</description>
+	 </property>
