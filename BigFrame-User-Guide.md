@@ -73,7 +73,7 @@ Before running BigFrame, you need to edit the `conf/config.sh` to set the follow
     HADOOP_HOME: By default, it tries to get it from the environment variables.
     TPCDS_LOCAL: A temp directory to store the imtermediate data for tpcds generator. 
 
-For example, you need to tell where BigFrame can find Spark if you want to run the benchmark on Spark. This can be done by specified the SPARK_HOME parameter as follow
+There are other variable related to the drivers. For example, you need to tell where BigFrame can find Spark if you want to run the benchmark on Spark. This can be done by specified the SPARK_HOME parameter as follow
 
     SPARK_HOME=/path/to/spark_home
 
