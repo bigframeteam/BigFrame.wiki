@@ -14,6 +14,6 @@ To generate the Eclipse project files, do
     $ sbt/sbt eclipse
 
 ## Build
-To build BigFrame from source, execute the the command,
+To build BigFrame from source, execute the the command
     
     sbt/sbt assembly
