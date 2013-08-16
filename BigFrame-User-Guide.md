@@ -6,7 +6,11 @@ BigFrame is a benchmark generator, which captures your requirement by the 3V's, 
 
 ## Prequisite
 
-Since BigFrame relies on hadoop to do the parallel data generation, it is a must to install hadoop beforehand. Currently, we only test the program on Hadoop version 1.0.4. 
+Since BigFrame relies on hadoop to do the parallel data generation, it is a must to install hadoop beforehand. 
+
+BigFrame requires:
+* JDK 1.6 is needed, JDK 1.7 is recommended.
+* Hadoop 1.0.4 (other versions are not tested)
 
 ## Benchmark specification
 You can tailor the specification to meet you special need by modifying the file
@@ -63,9 +67,11 @@ Besides the 3V's, you can also specify which engine the query will run on. Furth
 Of course, you need to install and setup the corresponding systems before actually run the queries, BigFrame will not do this job for you. 
 
 ## BigFrame Configuration
-Before one can actually run the BigFrame program, you need to modified some configurations in the file
 
-    conf/config.sh
+Before running BigFrame, you need to edit the `conf/config.sh` to set the following variables:
+
+    HADOOP_HOME: By default, it tries to get it from the environment variables.
+    TPCDS_LOCAL: A temp directory to store the imtermediate data for tpcds generator. 
 
 For example, you need to tell where BigFrame can find Spark if you want to run the benchmark on Spark. This can be done by specified the SPARK_HOME parameter as follow
 
