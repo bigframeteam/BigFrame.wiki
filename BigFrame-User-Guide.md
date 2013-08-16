@@ -5,5 +5,11 @@ BigFrame is a benchmark generator, which captures user's requirement by the 3V's
 * The benchmark metrics
 
 ## Benchmark specification
-User can tailor the specification to meet their special needs by modifying the file \\
+User can tailor the specification to meet their special needs by modifying the file
+
 `cong/bigframe-core`
+
+For example, to select a application domain to benchmark on, one can specify the corresponding domain name to 
+the property 
+
+`bigframe.application.domain`
