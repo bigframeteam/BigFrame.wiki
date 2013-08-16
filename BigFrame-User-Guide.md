@@ -1,4 +1,4 @@
-BigFrame is a benchmark generator, which captures user's requirement by the 3V's, namely, Volume, Variety and Velocity emphasized in the Big Data environment. Given the benchmark specification a user provided, it will generate
+BigFrame is a benchmark generator, which captures your requirement by the 3V's, namely, Volume, Variety and Velocity emphasized in the Big Data environment. Given the benchmark specification you provided, it will generate
 * The set of data for initial load (with data loading utility)
 * The refresh pattern for each data set (with refresh driver)
 * The query stream (with query implementation and driver to run on different systems)
@@ -9,22 +9,22 @@ BigFrame is a benchmark generator, which captures user's requirement by the 3V's
 Since BigFrame uses hadoop to do the parallel data generation, it is a must to install hadoop beforehand. Currently, we only test the program on Hadoop version 1.0.4. 
 
 ## Benchmark specification
-Users can tailor the specification to meet their special needs by modifying the file
+You can tailor the specification to meet their special needs by modifying the file
 
-`cong/bigframe-core.xml`
+    cong/bigframe-core.xml
 
-For example, to select a application domain to benchmark on, one can specify the corresponding domain name as following,
+For example, to select a application domain to benchmark on, you can specify the corresponding domain name as following,
 
-	 <property>
+	<property>
 		<name>bigframe.application.domain</name>
 		<value>BI</value>
 		<description>
 			Choose the application domain you want to benchmark on.
 			Currently, supported applications are: BI
 		</description>
-	 </property>
+	</property>
 
-To specify the data volume, one can choose from five candidate size,
+To specify the data volume, you can choose from five candidate size,
 	
 	<property>
 		<name>bigframe.datavolume</name>
@@ -38,7 +38,7 @@ To specify the data volume, one can choose from five candidate size,
 		</description>
 	</property>
 
-Besides the 3V's, users can also specify which engine the query will run on. Further more, if a query involves several data type, users can even tell BigFrame which engine will do the job for each specific data type. For example,
+Besides the 3V's, you can also specify which engine the query will run on. Further more, if a query involves several data type, you can even tell BigFrame which engine will do the job for each specific data type. For example,
 
 	<property>
 		<name>bigframe.queryengine.relational</name>
@@ -60,11 +60,26 @@ Besides the 3V's, users can also specify which engine the query will run on. Fur
 		<value>hadoop</value>
 	</property>
 
-Of course, users need to install the corresponding systems before actually run the queries, BigFrame will not do this job for you. 
+Of course, you need to install the corresponding systems before actually run the queries, BigFrame will not do this job for you. 
 
 ## BigFrame Configuration
-Before one can actually run the BigFrame program, she needs to modified some configuration in the file
+Before one can actually run the BigFrame program, you need to modified some configuration in the file
 
-`conf/config.sh`
+    conf/config.sh
 
-For example, it needs to tell where BigFrame can find Spark if one want to run the benchmark on Spark. 
+For example, you need to tell where BigFrame can find Spark if you want to run the benchmark on Spark. This can be done by specified the SPARK_HOME parameter as follow
+
+    SPARK_HOME=/path/to/spark_home
+
+## Run BigFrame
+After finish all the setup above, you can actually run the BigFrame program. The first program you need to run is the data generator. To start the data generator, you can type the following command in BigFrame's root directory
+
+    /bin/datagen -mode datagen
+
+Then, it will try to generate the set of data you specified before. Be sure that you have started the HDFS and MapReduce Engine. 
+
+After the data generation finish, you can now run the benchmark queries by this command
+
+    /bin/qgen -mode runqueries
+
+It will prepare a set of queries based on you benchmark specification, and then run the queries on the system you specified.
