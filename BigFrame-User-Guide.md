@@ -7,9 +7,15 @@ BigFrame is a benchmark generator, which captures user's requirement by the 3V's
 ## Benchmark specification
 User can tailor the specification to meet their special needs by modifying the file
 
-`cong/bigframe-core`
+`cong/bigframe-core.xml`
 
-For example, to select a application domain to benchmark on, one can specify the corresponding domain name to 
-the property 
+For example, to select a application domain to benchmark on, one can specify the corresponding domain name as following,
 
-`bigframe.application.domain`
+	$ <property>
+	$	<name>bigframe.application.domain</name>
+	$	<value>BI</value>
+	$	<description>
+	$		Choose the application domain you want to benchmark on.
+	$		Currently, supported applications are: BI
+	$	</description>
+	$ </property>
