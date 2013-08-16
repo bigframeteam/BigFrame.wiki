@@ -34,7 +34,7 @@ To specify the data volume, one can choose from five candidate size,
 		</description>
 	</property>
 
-Besides the 3V's, users can also specify which engine the query will run on. Further more, if a query involves several data type, users can even tell BigFrame which engine will do the job for a specific data type. For example,
+Besides the 3V's, users can also specify which engine the query will run on. Further more, if a query involves several data type, users can even tell BigFrame which engine will do the job for each specific data type. For example,
 
 	<property>
 		<name>bigframe.queryengine.relational</name>
@@ -55,4 +55,11 @@ Besides the 3V's, users can also specify which engine the query will run on. Fur
 		<name>bigframe.queryengine.text</name>
 		<value>hadoop</value>
 	</property>
+
+Of course, users need to install the corresponding systems before actually run the queries, BigFrame will not do this job for you. 
+
+## BigFrame Configuration
+Before one can actually run the BigFrame program, she needs to modified some configuration in the file
+
+`conf/config.sh`
 
