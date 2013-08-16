@@ -12,6 +12,10 @@ BigFrame requires:
 * JDK 1.6 is needed, JDK 1.7 is recommended.
 * Hadoop 1.0.4 (other versions are not tested)
 
+To build BigFrame from source, execute the the command,
+    
+    sbt/sbt assembly
+
 ## Benchmark specification
 You can tailor the specification to meet you special need by modifying the file
 
