@@ -19,3 +19,18 @@ For example, to select a application domain to benchmark on, one can specify the
 			Currently, supported applications are: BI
 		</description>
 	 </property>
+
+To specify the data volume, we can choose from five candidate size,
+	
+	<property>
+		<name>bigframe.datavolume</name>
+		<value>tiny</value>
+		<description>
+			tiny: around 10GB
+			small: around 100GB
+			medium: around 1TB
+			large: around 10TB
+			extra large: around 100TB 
+		</description>
+	</property>
+
