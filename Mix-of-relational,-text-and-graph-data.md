@@ -4,6 +4,7 @@ Generate a report listing total sales and total sentiment of products during cam
 
 ### Pictorial workflow
 
+The workflow in summary:
 ![alt-text] (RelationalTextGraphWorkflow-part1.png)
 
 The Details workflow to compute the TwitterRank:
