@@ -7,5 +7,5 @@ Generate a report listing total sales and total sentiment of products during cam
 The workflow in summary:
 ![alt-text] (RelationalTextGraphWorkflow-part1.png)
 
-The Details workflow to compute the TwitterRank. Notice that, before we conduct the actual Twitter Rank computation, there will be several steps for computing the Transit Matrix used by the TwitterRank algorithm.  
+The detailed workflow to compute the TwitterRank. Notice that, before we conduct the actual Twitter Rank computation, there will be several steps for computing the Transit Matrix used by the TwitterRank algorithm.  
 ![alt-text] (RelationalTextGraphWorkflow-part2.png)
