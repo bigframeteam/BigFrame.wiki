@@ -32,11 +32,11 @@ For example, to select an application domain to benchmark on, you can specify th
 		</description>
 	</property>
 
-To specify the data volume, you can choose from five candidate size,
+To specify the data volume, you can enter an number presented your data size,
 	
 	<property>
 		<name>bigframe.datavolume</name>
-		<value>tiny</value>
+		<value>10</value>
 		<description>
 			tiny: around 10GB
 			small: around 100GB
@@ -55,7 +55,7 @@ Besides the 3V's, you can also specify which engine the query will run on. Furth
 	
 	<property>
 		<name>bigframe.queryengine.graph</name>
-		<value>spark</value>
+		<value>hive</value>
 	</property>
 	
 	<property>
@@ -65,7 +65,7 @@ Besides the 3V's, you can also specify which engine the query will run on. Furth
 
 	<property>
 		<name>bigframe.queryengine.text</name>
-		<value>hadoop</value>
+		<value>hive-tez</value>
 	</property>
 
 Of course, you need to install and setup the corresponding systems before actually run the queries, BigFrame will not do this job for you. 
