@@ -98,6 +98,7 @@ you need to edit the `conf/hadoop-env.sh` to set the following variables:
     HIVE_USERNAME: The Hive UserName
 
 you need to edit the `conf/thoth-config.sh` to set the following variables:
+
     METADATA_DB_NAME: The database name you want to store the profiling result
     METADATA_DB_CONNECTION: The connection address to connect to MySQL server
     METADATA_DB_USERNAME: The username that can write to the database you use.
