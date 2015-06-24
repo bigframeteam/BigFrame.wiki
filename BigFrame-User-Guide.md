@@ -55,7 +55,7 @@ Besides the 3V's, you can also specify which engine the query will run on. Furth
 	
 	<property>
 		<name>bigframe.queryengine.graph</name>
-		<value>hive</value>
+		<value>hive-tez</value>
 	</property>
 	
 	<property>
